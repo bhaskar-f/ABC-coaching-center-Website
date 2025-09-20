@@ -1,0 +1,198 @@
+/* ====================
+   Global Styles
+   ==================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-family: "Montserrat", Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  color: #222;
+  background: #f7f9fa;
+  overflow-x: hidden;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+#main {
+  flex: 1;
+  min-height: calc(100vh - 16vh);
+  margin: 0;
+  padding: 0;
+}
+
+body, h1, h2, h3, h4, h5, h6, p, a, button {
+  font-family: "Montserrat", sans-serif;
+}
+
+/* ====================
+   Header
+   ==================== */
+#header {
+  width: 100%;
+  position: relative;
+}
+
+#logo_section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background: linear-gradient(90deg, #436a91 0%, #003161 50%, #436a91 100%);
+  height: 8vh;
+}
+
+#logo_section h1 a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+#contact_details {
+  display: flex;
+  align-items: center;
+}
+
+#contact_details a {
+  margin-left: 18px;
+  padding: 7px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  transition: background 0.2s ease;
+  font-size: 1rem;
+  height: 40px;
+}
+
+.contact-link { background: #4ca1af; color: #fff; }
+.contact-link:hover { background: #357c99; }
+.whatsapp-link { background: #25d366; color: #fff; }
+.whatsapp-link:hover { background: #128c7e; }
+
+#nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #436a91;
+  font-size: 1.1rem;
+  padding: 10px 0;
+}
+
+#list { display: flex; gap: 20px; list-style: none; }
+#list li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+#list li a:hover { background: rgba(255, 255, 255, 0.15); }
+
+/* ====================
+   Hero Section
+   ==================== */
+#hero {
+  width: 100%;
+  height: calc(100vh - 16vh);
+  overflow: hidden;
+  position: relative;
+}
+
+#hero_slider img { width: 100%; height: 100%; object-fit: cover; }
+.slide { position: absolute; top:0; left:0; width:100%; height:100%; opacity:0; transition: opacity 0.5s ease; }
+.slide.active { opacity:1; z-index:1; }
+
+.arrow {
+  position: absolute; top:50%; transform:translateY(-50%);
+  background: rgba(60,60,60,0.5); color:#fff; border:none;
+  width:48px; height:48px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+  cursor:pointer; opacity:0; visibility:hidden; transition:all 0.3s ease;
+}
+#hero:hover .arrow { opacity:1; visibility:visible; }
+
+/* ====================
+   Courses Section
+   ==================== */
+#course_section { padding:60px 0; background:#f7f9fa; text-align:center; }
+#course_section h1 { font-size:2.5rem; font-weight:700; color:#003161; margin-bottom:40px; }
+
+.course_card { background:#fff; border-radius:18px; box-shadow:0 4px 24px rgba(60,70,158,0.08); padding:24px; width:260px; text-align:center; transition: all 0.3s; }
+.course_card:hover { transform:translateY(-8px) scale(1.03); box-shadow:0 8px 32px rgba(60,70,158,0.16); }
+.course_card h3 { color:#436a91; }
+.course_btn { background:#436a91; color:#fff; border-radius:8px; padding:8px 22px; text-decoration:none; transition: background 0.3s; }
+.course_btn:hover { background:#5a7ba3; }
+
+/* ====================
+   Testimonials
+   ==================== */
+.testimonial-container { max-width:800px; margin:40px auto; padding:30px; background:#fff; border-radius:15px; box-shadow:0 10px 30px rgba(0,0,0,0.08); }
+.testimonial-header h2 { color:#2c3e50; font-size:32px; margin-bottom:10px; }
+.testimonial-header p { color:#7f8c8d; font-size:18px; }
+
+.testimonial { display:none; }
+.testimonial.active { display:block; }
+
+.stars { color:#f39c12; margin-bottom:20px; font-size:18px; }
+
+/* ====================
+   Footer
+   ==================== */
+footer { background:linear-gradient(135deg,#2c3e50,#34495e); border-top:3px solid #436a91; width:100%; margin:0; padding:40px 0; position:relative; clear:both; }
+footer .container-fluid { padding: 0 2rem; }
+footer h5, footer h6 { color:#436a91; font-weight:600; margin-bottom:1rem; }
+
+.social-links { display:flex; justify-content:center; gap:1rem; flex-wrap:wrap; }
+.social-link { width:40px; height:40px; border-radius:8px; display:flex; align-items:center; justify-content:center; background:rgba(255,255,255,0.1); color:#fff; transition:0.3s; }
+.social-link:hover { background:#436a91; transform:translateY(-2px); color:#fff; }
+
+footer .btn-outline-light { border-color:#436a91; color:#436a91; }
+footer .btn-outline-light:hover { background:#436a91; color:#fff; }
+footer .btn-success { background:#25d366; border-color:#25d366; }
+footer .btn-success:hover { background:#128c7e; border-color:#128c7e; }
+
+/* ====================
+   Contact Section
+   ==================== */
+#contact .btn { border-radius:8px; font-weight:500; padding:10px 16px; transition:all 0.3s; }
+#contact .btn-outline-primary:hover { background:#436a91; color:#fff; }
+#contact .btn-outline-secondary:hover { background:#5a7ba3; color:#fff; }
+#contact .btn-success:hover { background:#128c7e; color:#fff; }
+
+/* ====================
+   Responsive
+   ==================== */
+@media (max-width: 992px) {
+  #logo_section { flex-direction: column; height:auto; padding:15px; text-align:center; }
+  #contact_details { margin-top:10px; }
+  #list { flex-wrap:wrap; gap:10px; }
+  .course_card { width:220px; }
+}
+
+@media (max-width: 768px) {
+  footer { text-align:center; }
+  .social-links { justify-content:center; }
+  footer .btn { width:100%; max-width:250px; margin-bottom:10px; }
+  #hero { height: 50vh; }
+}
+
+@media (max-width: 576px) {
+  #logo_section h1 a { font-size:1.2rem; }
+  .course_card { width:180px; padding:16px; }
+  footer h5 { font-size:1.1rem; }
+  footer h6 { font-size:1rem; }
+  .social-link { width:36px; height:36px; }
+}
